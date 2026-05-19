@@ -1,0 +1,21 @@
+{
+  "values": [
+    "minecraft:poison",
+    "minecraft:wither",
+    "minecraft:instant_damage",
+    "minecraft:nausea",
+    "minecraft:blindness",
+    "minecraft:slowness",
+    "minecraft:unluck",
+    "minecraft:weakness",
+    "minecraft:bad_omen",
+    "minecraft:hunger",
+    "minecraft:mining_fatigue",
+    "minecraft:darkness",
+    "minecraft:weaving",
+    "minecraft:infested",
+    "minecraft:wind_charged",
+    "minecraft:oozing",
+    "minecraft:levitation"
+  ]
+}

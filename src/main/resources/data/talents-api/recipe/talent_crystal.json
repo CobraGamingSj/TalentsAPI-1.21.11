@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "#a#",
+    "###"
+  ],
+  "key": {
+    "#": [
+      "minecraft:emerald"
+    ],
+    "a": [
+      "minecraft:nether_star"
+    ]
+  },
+  "result": {
+    "id": "combatmod:talent_crystal",
+    "count": 1
+  },
+  "show_notification": true
+}

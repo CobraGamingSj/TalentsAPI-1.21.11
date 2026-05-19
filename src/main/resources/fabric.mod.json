@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "talents-api",
+  "version": "${version}",
+  "name": "Talents",
+  "description": "This api mod helps you add Talents",
+  "authors": [
+    "CobraGamingSJ"
+  ],
+  "contact": {
+    "email": "cobragamingsj@gmail.com"
+  },
+  "license": "MIT",
+  "icon": "assets/combatmod/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.cobra.talents.TalentsMod"
+    ],
+    "client": [
+      "net.cobra.talents.client.TalentsModClient"
+    ]
+  },
+  "mixins": [
+    "talentsapi.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+		"minecraft": "1.21.11",
+		"java": ">=21",
+		"fabric-api": ">=0.139.4+1.21.11"
+	}
+}
