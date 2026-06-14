@@ -1,4 +1,4 @@
-package net.cobra.talents.util;
+package net.cobra.api.talents.util;
 
 public interface PlayerEntityAccessor {
 

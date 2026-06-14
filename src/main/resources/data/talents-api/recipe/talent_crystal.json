@@ -15,7 +15,7 @@
     ]
   },
   "result": {
-    "id": "combatmod:talent_crystal",
+    "id": "talents-api:talent_crystal",
     "count": 1
   },
   "show_notification": true

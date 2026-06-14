@@ -1,4 +1,4 @@
-//package net.cobra.talents.command.argument;
+//package net.cobra.api.talents.command.argument;
 //
 //import net.minecraft.nbt.NbtElement;
 //import net.minecraft.nbt.NbtOps;

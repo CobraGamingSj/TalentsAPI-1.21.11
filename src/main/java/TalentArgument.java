@@ -1,7 +1,7 @@
-//package net.cobra.talents.command.argument;
+//package net.cobra.api.talents.command.argument;
 //
-//import net.cobra.talents.effect.TalentEffect;
-//import net.cobra.talents.util.Talent;
+//import net.cobra.api.talents.effect.TalentEffect;
+//import net.cobra.api.talents.util.Talent;
 //
 //public class TalentArgument {
 //    public final Talent<? extends TalentEffect> talent;

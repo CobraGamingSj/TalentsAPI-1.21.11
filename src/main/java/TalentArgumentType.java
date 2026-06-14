@@ -1,4 +1,4 @@
-//package net.cobra.talents.command.argument;
+//package net.cobra.api.talents.command.argument;
 //
 //import com.mojang.brigadier.StringReader;
 //import com.mojang.brigadier.arguments.ArgumentType;
@@ -6,8 +6,8 @@
 //import com.mojang.brigadier.exceptions.CommandSyntaxException;
 //import com.mojang.brigadier.suggestion.Suggestions;
 //import com.mojang.brigadier.suggestion.SuggestionsBuilder;
-//import net.cobra.talents.event.TalentManager;
-//import net.cobra.talents.util.Talent;
+//import net.cobra.api.talents.event.TalentManager;
+//import net.cobra.api.talents.util.Talent;
 //import net.minecraft.command.CommandRegistryAccess;
 //import net.minecraft.util.Identifier;
 //

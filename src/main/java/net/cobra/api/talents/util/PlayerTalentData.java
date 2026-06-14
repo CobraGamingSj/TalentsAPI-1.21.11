@@ -1,11 +1,10 @@
-package net.cobra.talents.util;
+package net.cobra.api.talents.util;
 
-import net.cobra.talents.TalentsMod;
-import net.minecraft.nbt.NbtCompound;
-import net.minecraft.storage.ReadView;
-import net.minecraft.storage.WriteView;
-import net.minecraft.util.Identifier;
-
+import net.cobra.api.talents.TalentsAPIMod;
+import net.minecraft.nbt.CompoundTag;
+import net.minecraft.resources.Identifier;
+import net.minecraft.world.level.storage.ValueInput;
+import net.minecraft.world.level.storage.ValueOutput;
 import java.util.HashMap;
 import java.util.Map;
 
@@ -27,24 +26,24 @@ public class PlayerTalentData {
         talents.put(talentId, level);
     }
 
-    public void talents$writeTalentData(WriteView view) {
-        NbtCompound talentNbt = new NbtCompound();
+    public void talents$writeTalentData(ValueOutput view) {
+        CompoundTag talentNbt = new CompoundTag();
         for (Map.Entry<Identifier, Integer> entry : talents.entrySet()) {
             talentNbt.putInt(entry.getKey().toString(), entry.getValue());
         }
-        view.put("TalentData", NbtCompound.CODEC, talentNbt);
+        view.store("TalentData", CompoundTag.CODEC, talentNbt);
         view.putLong("PreviousShieldTime", this.lastShieldTime);
-        TalentsMod.LOGGER.info("Saved {} talents", talents.size());
+        TalentsAPIMod.LOGGER.info("Saved {} talents", talents.size());
     }
 
-    public void talents$readTalentData(ReadView view) {
-        NbtCompound talentNbt = view.read("TalentData", NbtCompound.CODEC).orElse(new NbtCompound());
+    public void talents$readTalentData(ValueInput view) {
+        CompoundTag talentNbt = view.read("TalentData", CompoundTag.CODEC).orElse(new CompoundTag());
         talents.clear();
-        for(String key : talentNbt.getKeys()) {
-            talents.put(Identifier.of(key), talentNbt.getInt(key).get());
+        for(String key : talentNbt.keySet()) {
+            talents.put(Identifier.parse(key), talentNbt.getInt(key).get());
         }
-        lastShieldTime = view.getLong("PreviousShieldTime", 0);
-        TalentsMod.LOGGER.info("Loaded {} talents", talents.size());
+        lastShieldTime = view.getLongOr("PreviousShieldTime", 0);
+        TalentsAPIMod.LOGGER.info("Loaded {} talents", talents.size());
     }
 
 //    public static PlayerTalentData getInstance() {

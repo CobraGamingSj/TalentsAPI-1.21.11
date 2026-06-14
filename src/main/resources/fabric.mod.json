@@ -11,14 +11,14 @@
     "email": "cobragamingsj@gmail.com"
   },
   "license": "MIT",
-  "icon": "assets/combatmod/icon.png",
+  "icon": "assets/talents-api/icon.png",
   "environment": "*",
   "entrypoints": {
     "main": [
-      "net.cobra.talents.TalentsMod"
+      "net.cobra.api.talents.TalentsAPIMod"
     ],
     "client": [
-      "net.cobra.talents.client.TalentsModClient"
+      "net.cobra.api.talents.client.TalentsModClient"
     ]
   },
   "mixins": [

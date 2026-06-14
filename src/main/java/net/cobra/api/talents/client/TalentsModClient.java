@@ -1,4 +1,4 @@
-package net.cobra.talents.client;
+package net.cobra.api.talents.client;
 
 import net.fabricmc.api.ClientModInitializer;
 

@@ -1,13 +1,13 @@
-//package net.cobra.talents.command;
+//package net.cobra.api.talents.command;
 //
 //import com.mojang.brigadier.CommandDispatcher;
 //import com.mojang.brigadier.arguments.IntegerArgumentType;
 //import com.mojang.brigadier.exceptions.CommandSyntaxException;
-//import net.cobra.talents.command.argument.TalentArgument;
-//import net.cobra.talents.command.argument.TalentArgumentType;
-//import net.cobra.talents.event.TalentManager;
-//import net.cobra.talents.item.ModItems;
-//import net.cobra.talents.util.Talent;
+//import net.cobra.api.talents.command.argument.TalentArgument;
+//import net.cobra.api.talents.command.argument.TalentArgumentType;
+//import net.cobra.api.talents.event.TalentManager;
+//import net.cobra.api.talents.item.ModItems;
+//import net.cobra.api.talents.util.Talent;
 //import net.minecraft.command.CommandRegistryAccess;
 //import net.minecraft.command.argument.EntityArgumentType;
 //import net.minecraft.command.permission.PermissionCheck;

@@ -1,6 +1,6 @@
 {
   "model": {
   "type": "minecraft:model",
-  "model": "combatmod:item/talent_crystal"
+  "model": "talents-api:item/talent_crystal"
   }
 }

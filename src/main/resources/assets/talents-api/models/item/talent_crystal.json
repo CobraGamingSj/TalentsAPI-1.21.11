@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "combatmod:item/talent_crystal"
+    "layer0": "talents-api:item/talent_crystal"
   }
 }
